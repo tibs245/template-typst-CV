@@ -97,7 +97,7 @@
   role: "Développeur Front-end Senior",
   beginingDate: "Août 2024",
   endDate: "Présent",
-  duration: "~2 ans",
+  duration: "~2 ans et 4 mois",
   contexte: [
     J'ai rejoint OVH pour développer et faire évoluer le Manager, l'interface d'administration des services OVHcloud, au sein d'une équipe Scrum riche et complète.
 
@@ -181,11 +181,11 @@
   role: "Développeur Senior", 
   beginingDate: "juin 2021",
   endDate: "décembre 2022",
-  duration: "1,5an",
+  duration: "1,5 an",
   contexte: [
     Le BearStudio avait besoin d'un développeur supplémentaire pour développer leurs projets. 
     
-    J'ai partager mon expérience, encadrer des juniors et rempli mes missions en autonomie a la fois en interne et en régie pour #link(<magnolia>, [Magnolia]).
+    J'ai partagé mon expérience, encadré des juniors et rempli mes missions en autonomie, à la fois en interne et en régie pour #link(<magnolia>, [Magnolia]).
   ],
   missions: [  
   - #linkLabel([Mission en régie de 7 mois chez Magnolia], <magnolia>)
@@ -221,12 +221,12 @@ skillsConcerned: (
   role: "Lead Dev en régie 4/5 jours semaine", 
   beginingDate: "mars 2022", 
   endDate: "décembre 2022",
-  duration: "9mois",
+  duration: "9 mois",
   contexte: [
-    #link(<bearstudio>, [Au sein du BearStudio]), j'ai fait une prestation de 9 mois en régis chez Magnolia de 4 à 5 jours/semaine.
+    #link(<bearstudio>, [Au sein du BearStudio]), j'ai fait une prestation de 9 mois en régie chez Magnolia de 4 à 5 jours/semaine.
 
-    Suite au départs des Lead-dev ainsi de la loi lemoine qui augmente les opportunités du marché de Magnolia.fr.
-    J'ai eu l'occasion d'intervenir avant de remplacé le lead-dev front.
+    Suite au départ des lead devs et à la loi Lemoine, qui augmente les opportunités du marché de Magnolia.fr.
+    J'ai eu l'occasion d'intervenir avant de remplacer le lead dev front.
     
     De cette manière j'ai participé à faire grandir l'équipe afin de répondre aux besoins métiers dans un moment important de leur développement.
   ],
@@ -266,7 +266,7 @@ skillsConcerned: (
 #mission(
   [Sweeflow], 
   role: "Co-Fondateur / Principal développeur", 
-  beginingDate: "Janvier 2020", 
+  beginingDate: "Janvier 2021", 
   endDate: "juin 2021",
   duration: "6 mois",
   contexte: [
@@ -305,14 +305,11 @@ skillsConcerned: (
   role: "Ingénieur Etudes & Développements", 
   beginingDate: "mai 2018", 
   endDate: "décembre 2020",
-  duration: "1 an",
+  duration: "2 ans et 7 mois",
   contexte: [
-    #link(<bearstudio>, [Au sein du BearStudio]), j'ai fait une prestation de 9 mois en régis chez Magnolia de 4 à 5 jours/semaine.
+    J'ai rejoint SII Rouen en tant qu'ingénieur études et développements, avec des prestations en régie chez des grands comptes : #linkLabel([Orange], <orange>) puis #linkLabel([SFR], <sfr>).
 
-    Suite au départs des Lead-dev ainsi de la loi lemoine qui augmente les opportunités du marché de Magnolia.fr.
-    J'ai eu l'occasion d'intervenir avant de remplacé le lead-dev front.
-    
-    De cette manière j'ai participé à faire grandir l'équipe afin de répondre aux besoins métiers dans un moment important de leur développement.
+    Au-delà des missions chez les clients, j'ai contribué à la vie de l'entreprise : conférences, mob programming, création d'une offre de service et présentation DevOps.
   ],
   missions: [
     - #linkLabel([Mission en régie 1 an chez SFR], <sfr>)
@@ -345,7 +342,7 @@ skillsConcerned: (
   endDate: "décembre 2020",
   duration: "+1 an",
   contexte: [
-    #link(<SII>, [Au sein du SII]), j'ai fait une prestation de 15 mois en régis chez SFR de 5 jours/semaine.
+    #link(<SII>, [Au sein du SII]), j'ai fait une prestation de 15 mois en régie chez SFR de 5 jours/semaine.
 
     Ma mission été essentiellement plus de l'ordre réseau et gestion de projet. Le développement étant moins présent sur cette mission. _(\~3mois de PHP)_
 
@@ -383,7 +380,7 @@ skillsConcerned: (
   [Orange <orange>], 
   role: "Développeur FullStack", 
   beginingDate: "mai 2018", 
-  endDate: "décembre 2020",
+  endDate: "mai 2019",
   duration: "1 an",
   contexte: [
     #link(<SII>, [Au sein du SII]), j'ai fait une prestation de 1 an en régis chez Orange de 5 jours/semaine.
@@ -613,7 +610,7 @@ skillsConcerned: (
   role: "Développeur Front-end", 
   beginingDate: "Mai 1995", 
   endDate: "Présent",
-  duration: "28 ans",
+  duration: "31 ans",
   contexte: [
     Je suis un grand passionné de l'informatique depuis toujours. De plus j'ai une activité d'auto-entrepreneur depuis le début de ma vie active.
 
